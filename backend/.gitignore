@@ -1,0 +1,7 @@
+# Backend secrets - NEVER commit these
+.env
+.env.local
+*.p8
+certs/
+deviceTokens.json
+timestamps/

@@ -1,0 +1,32 @@
+{
+  "name": "calevents-backend",
+  "version": "1.0.0",
+  "description": "APNs notification backend for CalEvents iOS app",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "NODE_ENV=development node server.js",
+    "test": "node test.js"
+  },
+  "keywords": [
+    "apns",
+    "push-notifications",
+    "ios",
+    "calendar"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "apn": "^2.2.0",
+    "dotenv": "^16.0.3",
+    "express": "^4.22.1",
+    "googleapis": "^171.4.0",
+    "ngrok": "^5.0.0-beta.2"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.20"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
